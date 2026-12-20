@@ -1,0 +1,6 @@
+/.lake
+.repair_tmp/
+__pycache__/
+*.egg-info/
+.env
+.venv/

@@ -1,0 +1,15 @@
+[project]
+name = "repairagent"
+version = "0.1.0"
+description = "LLM agent that repairs Lean 4 proofs using compiler errors as feedback"
+requires-python = ">=3.10"
+dependencies = ["requests"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["repairagent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

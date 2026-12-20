@@ -1,0 +1,13 @@
+{
+  "leanstral": {
+    "base_url": "https://api.mistral.ai/v1",
+    "model": "labs-leanstral-2603",
+    "key_env": "MISTRAL_API_KEY",
+    "note": "Check the exact Leanstral model id in the Mistral docs and edit it here."
+  },
+  "deepseek": {
+    "base_url": "https://openrouter.ai/api/v1",
+    "model": "deepseek/deepseek-v4-flash",
+    "key_env": "OPENROUTER_API_KEY"
+  }
+}
