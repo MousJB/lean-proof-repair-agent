@@ -24,10 +24,6 @@ theorem algebra_cubrtrp1oncubrtreq3_rcubp1onrcubeq5778 (r : ℝ)
     (h₀ : r ^ ((1 : ℝ) / 3) + 1 / r ^ ((1 : ℝ) / 3) = 3) : r ^ 3 + 1 / r ^ 3 = 5778 := by
   sorry
 
-theorem algebra_manipexpr_apbeq2cceqiacpbceqm2 (a b c : ℂ) (h₀ : a + b = 2 * c)
-  (h₁ : c = Complex.I) : a * c + b * c = -2 := by
-  sorry
-
 theorem algebra_sqineq_36azm9asqle36zsq (z a : ℝ) : 36 * (a * z) - 9 * a ^ 2 ≤ 36 * z ^ 2 := by
   sorry
 
@@ -36,10 +32,6 @@ theorem induction_divisibility_3div2tooddnp1 (n : ℕ) : 3 ∣ 2 ^ (2 * n + 1) +
 
 theorem mathd_algebra_11 (a b : ℝ) (h₀ : a ≠ b) (h₁ : a ≠ 2 * b)
     (h₂ : (4 * a + 3 * b) / (a - 2 * b) = 5) : (a + 11 * b) / (a - b) = 2 := by
-  sorry
-
-theorem mathd_algebra_114 (a : ℝ) (h₀ : a = 8) :
-    (16 * (a ^ 2) ^ ((1 : ℝ) / 3)) ^ ((1 : ℝ) / 3) = 4 := by
   sorry
 
 theorem mathd_algebra_116 (k x : ℝ) (h₀ : x = (13 - Real.sqrt 131) / 4)
@@ -62,10 +54,6 @@ theorem mathd_algebra_171 (f : ℝ → ℝ) (h₀ : ∀ x, f x = 5 * x + 4) : f 
   sorry
 
 theorem mathd_algebra_181 (n : ℝ) (h₀ : n ≠ 3) (h₁ : (n + 5) / (n - 3) = 2) : n = 11 := by
-  sorry
-
-theorem mathd_algebra_28 (c : ℝ) (f : ℝ → ℝ) (h₀ : ∀ x, f x = 2 * x ^ 2 + 5 * x + c)
-  (h₁ : ∃ x, f x ≤ 0) : c ≤ 25 / 8 := by
   sorry
 
 theorem mathd_algebra_293 (x : NNReal) :
@@ -92,10 +80,6 @@ theorem mathd_algebra_421 (a b c d : ℝ) (h₀ : b = a ^ 2 + 4 * a + 6)
   (h₄ : a < c) : c - a = 6 := by
   sorry
 
-theorem mathd_algebra_43 (a b : ℝ) (f : ℝ → ℝ) (h₀ : ∀ x, f x = a * x + b) (h₁ : f 7 = 4)
-  (h₂ : f 6 = 3) : f 3 = 0 := by
-  sorry
-
 theorem mathd_algebra_455 (x : ℝ) (h₀ : 2 * (2 * (2 * (2 * x))) = 48) : x = 3 := by
   sorry
 
@@ -119,10 +103,6 @@ theorem mathd_algebra_69 (rows seats : ℕ) (h₀ : rows * seats = 450)
   (h₁ : (rows + 5) * (seats - 3) = 450) : rows = 25 := by
   sorry
 
-theorem mathd_algebra_76 (f : ℤ → ℤ) (h₀ : ∀ n, Odd n → f n = n ^ 2)
-    (h₁ : ∀ n, Even n → f n = n ^ 2 - 4 * n - 1) : f 4 = -1 := by
-  sorry
-
 theorem mathd_algebra_96 (x y z a : ℝ) (h₀ : 0 < x ∧ 0 < y ∧ 0 < z)
   (h₁ : Real.log x - Real.log y = a) (h₂ : Real.log y - Real.log z = 15)
   (h₃ : Real.log z - Real.log x = -7) : a = -8 := by
@@ -135,10 +115,6 @@ theorem mathd_numbertheory_110 (a b : ℕ) (h₀ : 0 < a ∧ 0 < b ∧ b ≤ a) 
 theorem mathd_numbertheory_136 (n : ℕ) (h₀ : 123 * n + 17 = 39500) : n = 321 := by
   sorry
 
-theorem mathd_numbertheory_22 (b : ℕ) (h₀ : b < 10)
-  (h₁ : Nat.sqrt (10 * b + 6) * Nat.sqrt (10 * b + 6) = 10 * b + 6) : b = 3 ∨ b = 1 := by
-  sorry
-
 theorem mathd_numbertheory_232 (x y z : ZMod 31) (h₀ : x = 3⁻¹) (h₁ : y = 5⁻¹)
   (h₂ : z = (x + y)⁻¹) : z = 29 := by
   sorry
@@ -146,17 +122,7 @@ theorem mathd_numbertheory_232 (x y z : ZMod 31) (h₀ : x = 3⁻¹) (h₁ : y =
 theorem mathd_numbertheory_233 (b : ZMod (11 ^ 2)) (h₀ : b = 24⁻¹) : b = 116 := by
   sorry
 
-theorem mathd_numbertheory_235 : (29 * 79 + 31 * 81) % 10 = 2 := by
-  sorry
-
-theorem mathd_numbertheory_247 (n : ℕ) (h₀ : 3 * n % 11 = 2) : n % 11 = 8 := by
-  sorry
-
 theorem mathd_numbertheory_301 (j : ℕ) (h₀ : 0 < j) : 3 * (7 * ↑j + 3) % 7 = 2 := by
-  sorry
-
-theorem mathd_numbertheory_314 (r n : ℕ) (h₀ : r = 1342 % 13) (h₁ : 0 < n) (h₂ : 1342 ∣ n)
-    (h₃ : n % 13 < r) : 6710 ≤ n := by
   sorry
 
 theorem mathd_numbertheory_345 : (2000 + 2001 + 2002 + 2003 + 2004 + 2005 + 2006) % 7 = 0 := by
@@ -181,10 +147,6 @@ theorem mathd_numbertheory_769 : (129 ^ 34 + 96 ^ 38) % 11 = 9 := by
   sorry
 
 theorem mathd_numbertheory_92 (n : ℕ) (h₀ : 5 * n % 17 = 8) : n % 17 = 5 := by
-  sorry
-
-theorem numbertheory_aoddbdiv4asqpbsqmod8eq1 (a : ℤ) (b : ℕ) (h₀ : Odd a) (h₁ : 4 ∣ b) :
-    (a ^ 2 + b ^ 2) % 8 = 1 := by
   sorry
 
 theorem numbertheory_sqmod3in01d (a : ℤ) : a ^ 2 % 3 = 0 ∨ a ^ 2 % 3 = 1 := by

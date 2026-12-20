@@ -24,12 +24,6 @@
   "statement": "theorem algebra_cubrtrp1oncubrtreq3_rcubp1onrcubeq5778 (r : ℝ)\n    (h₀ : r ^ ((1 : ℝ) / 3) + 1 / r ^ ((1 : ℝ) / 3) = 3) : r ^ 3 + 1 / r ^ 3 = 5778"
  },
  {
-  "name": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
-  "split": "valid",
-  "informal": "Given that $a+b = 2c$ and $c = \\text{Im}(1)$, show that $ac+bc=-2$.",
-  "statement": "theorem algebra_manipexpr_apbeq2cceqiacpbceqm2 (a b c : ℂ) (h₀ : a + b = 2 * c)\n  (h₁ : c = Complex.I) : a * c + b * c = -2"
- },
- {
   "name": "algebra_sqineq_36azm9asqle36zsq",
   "split": "valid",
   "informal": "For real numbers a and z, show that $36az - 9a^2 \\leq 36z^2$.",
@@ -46,12 +40,6 @@
   "split": "valid",
   "informal": "What is the simplified numerical value of $\\frac{a+11b}{a-b}$ if $\\frac{4a+3b}{a-2b}=5$? Show that it is 2.",
   "statement": "theorem mathd_algebra_11 (a b : ℝ) (h₀ : a ≠ b) (h₁ : a ≠ 2 * b)\n    (h₂ : (4 * a + 3 * b) / (a - 2 * b) = 5) : (a + 11 * b) / (a - b) = 2"
- },
- {
-  "name": "mathd_algebra_114",
-  "split": "test",
-  "informal": "If $a = 8$, what is the value of $\\left(16\\sqrt[3]{a^2}\\right)^{\\frac 13}$? Show that it is 4.",
-  "statement": "theorem mathd_algebra_114 (a : ℝ) (h₀ : a = 8) :\n    (16 * (a ^ 2) ^ ((1 : ℝ) / 3)) ^ ((1 : ℝ) / 3) = 4"
  },
  {
   "name": "mathd_algebra_116",
@@ -88,12 +76,6 @@
   "split": "valid",
   "informal": "If $\\displaystyle\\frac{n+5}{n-3} = 2$ what is the value of $n$? Show that it is 11.",
   "statement": "theorem mathd_algebra_181 (n : ℝ) (h₀ : n ≠ 3) (h₁ : (n + 5) / (n - 3) = 2) : n = 11"
- },
- {
-  "name": "mathd_algebra_28",
-  "split": "valid",
-  "informal": "What is the largest number $c$ such that $2x^2+5x+c=0$ has at least one real solution? Express your answer as a common fraction. Show that it is \\frac{25}{8}.",
-  "statement": "theorem mathd_algebra_28 (c : ℝ) (f : ℝ → ℝ) (h₀ : ∀ x, f x = 2 * x ^ 2 + 5 * x + c)\n  (h₁ : ∃ x, f x ≤ 0) : c ≤ 25 / 8"
  },
  {
   "name": "mathd_algebra_293",
@@ -138,12 +120,6 @@
   "statement": "theorem mathd_algebra_421 (a b c d : ℝ) (h₀ : b = a ^ 2 + 4 * a + 6)\n  (h₁ : b = 1 / 2 * a ^ 2 + a + 6) (h₂ : d = c ^ 2 + 4 * c + 6) (h₃ : d = 1 / 2 * c ^ 2 + c + 6)\n  (h₄ : a < c) : c - a = 6"
  },
  {
-  "name": "mathd_algebra_43",
-  "split": "valid",
-  "informal": "What is the $x$-coordinate for the $x$-intercept of the line containing the points $(7,4)$ and $(6,3)$? Show that it is 3.",
-  "statement": "theorem mathd_algebra_43 (a b : ℝ) (f : ℝ → ℝ) (h₀ : ∀ x, f x = a * x + b) (h₁ : f 7 = 4)\n  (h₂ : f 6 = 3) : f 3 = 0"
- },
- {
   "name": "mathd_algebra_455",
   "split": "valid",
   "informal": "At each basketball practice last week, Jenny made twice as many free throws as she made at the previous practice.  At her fifth practice she made 48 free throws.  How many free throws did she make at the first practice? Show that it is 3.",
@@ -180,12 +156,6 @@
   "statement": "theorem mathd_algebra_69 (rows seats : ℕ) (h₀ : rows * seats = 450)\n  (h₁ : (rows + 5) * (seats - 3) = 450) : rows = 25"
  },
  {
-  "name": "mathd_algebra_76",
-  "split": "test",
-  "informal": "For integers $n$, let \\[f(n) = \\left\\{\n\\begin{array}{cl}\nn^2 & \\text{ if }n\\text{ is odd}, \\\\\nn^2 - 4n - 1 & \\text{ if }n\\text{ is even}.\n\\end{array}\n\\right.\\]Find $f(f(f(f(f(4)))))$. Show that it is 1.",
-  "statement": "theorem mathd_algebra_76 (f : ℤ → ℤ) (h₀ : ∀ n, Odd n → f n = n ^ 2)\n    (h₁ : ∀ n, Even n → f n = n ^ 2 - 4 * n - 1) : f 4 = -1"
- },
- {
   "name": "mathd_algebra_96",
   "split": "valid",
   "informal": "If $x$, $y$, and $z$ are positive real numbers satisfying: \\begin{align*}\n\\log x - \\log y &= a, \\\\\n\\log y - \\log z &= 15, \\text{ and} \\\\\n\\log z - \\log x &= -7, \\\\\n\\end{align*}where $a$ is a real number, what is $a$? Show that it is -8.",
@@ -204,12 +174,6 @@
   "statement": "theorem mathd_numbertheory_136 (n : ℕ) (h₀ : 123 * n + 17 = 39500) : n = 321"
  },
  {
-  "name": "mathd_numbertheory_22",
-  "split": "valid",
-  "informal": "The two-digit number $``B6,''$ where $B$ is the tens digit, is the square of a positive integer. How many distinct possible values are there for $B$? Show that it is 2.",
-  "statement": "theorem mathd_numbertheory_22 (b : ℕ) (h₀ : b < 10)\n  (h₁ : Nat.sqrt (10 * b + 6) * Nat.sqrt (10 * b + 6) = 10 * b + 6) : b = 3 ∨ b = 1"
- },
- {
   "name": "mathd_numbertheory_232",
   "split": "valid",
   "informal": "Compute $(3^{-1}+5^{-1})^{-1}\\pmod{31}$. Express your answer as an integer from $0$ to $30$, inclusive. Show that it is 29.",
@@ -222,28 +186,10 @@
   "statement": "theorem mathd_numbertheory_233 (b : ZMod (11 ^ 2)) (h₀ : b = 24⁻¹) : b = 116"
  },
  {
-  "name": "mathd_numbertheory_235",
-  "split": "test",
-  "informal": "Find the units digit of $29 \\cdot 79 + 31 \\cdot 81$. Show that it is 2.",
-  "statement": "theorem mathd_numbertheory_235 : (29 * 79 + 31 * 81) % 10 = 2"
- },
- {
-  "name": "mathd_numbertheory_247",
-  "split": "test",
-  "informal": "Solve the congruence $3n \\equiv 2 \\pmod{11}$, as a residue modulo 11.  (Give an answer between 0 and 10.) Show that it is 8.",
-  "statement": "theorem mathd_numbertheory_247 (n : ℕ) (h₀ : 3 * n % 11 = 2) : n % 11 = 8"
- },
- {
   "name": "mathd_numbertheory_301",
   "split": "valid",
   "informal": "If $j$ is a positive integer and the expression $(7j+3)$ is multiplied by 3 and then divided by 7, what is the remainder? Show that it is 2.",
   "statement": "theorem mathd_numbertheory_301 (j : ℕ) (h₀ : 0 < j) : 3 * (7 * ↑j + 3) % 7 = 2"
- },
- {
-  "name": "mathd_numbertheory_314",
-  "split": "test",
-  "informal": "Let $r$ be the remainder when $1342$ is divided by $13$.\n\nDetermine the smallest positive integer that has these two properties:\n\n$\\bullet~$ It is a multiple of $1342$.\n\n$\\bullet~$ Its remainder upon being divided by $13$ is smaller than $r$. Show that it is 6710.",
-  "statement": "theorem mathd_numbertheory_314 (r n : ℕ) (h₀ : r = 1342 % 13) (h₁ : 0 < n) (h₂ : 1342 ∣ n)\n    (h₃ : n % 13 < r) : 6710 ≤ n"
  },
  {
   "name": "mathd_numbertheory_345",
@@ -286,12 +232,6 @@
   "split": "valid",
   "informal": "Solve the congruence $5n \\equiv 8 \\pmod{17}$, as a residue modulo 17.  (Give an answer between 0 and 16.) Show that it is 5.",
   "statement": "theorem mathd_numbertheory_92 (n : ℕ) (h₀ : 5 * n % 17 = 8) : n % 17 = 5"
- },
- {
-  "name": "numbertheory_aoddbdiv4asqpbsqmod8eq1",
-  "split": "test",
-  "informal": "Let $a$ be an odd integer number and $b$ be a natural number such that $4 \\mid b$. Show that $a^2 + b^2 \\equiv 1 \\mod 8$.",
-  "statement": "theorem numbertheory_aoddbdiv4asqpbsqmod8eq1 (a : ℤ) (b : ℕ) (h₀ : Odd a) (h₁ : 4 ∣ b) :\n    (a ^ 2 + b ^ 2) % 8 = 1"
  },
  {
   "name": "numbertheory_sqmod3in01d",

@@ -78,3 +78,12 @@ def test_sorry_is_not_a_proof():
 def test_curve():
     rows = [{"solved_at": 1}, {"solved_at": 3}, {"solved_at": None}, {"solved_at": 2}]
     assert curve(rows, 3) == [0.25, 0.5, 0.75]
+
+
+def test_subset_matches_generated_lean_file():
+    import subprocess
+    import sys
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parent.parent
+    subprocess.run([sys.executable, str(root / "scripts" / "gen_statements.py"), "--check"], check=True)
