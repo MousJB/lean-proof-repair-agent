@@ -1,6 +1,7 @@
 """Compile Lean code with `lake env lean` inside a Mathlib project."""
 from __future__ import annotations
 
+import os
 import re
 import subprocess
 import uuid
@@ -28,6 +29,11 @@ class CompileResult:
         return self.ok and not self.sorry
 
 
+def clean_env() -> dict:
+    """Lean runs model-written code: do not hand it our API keys."""
+    return {k: v for k, v in os.environ.items() if not k.upper().endswith("_KEY")}
+
+
 def strip_comments(code: str) -> str:
     code = re.sub(r"/-.*?-/", "", code, flags=re.S)
     return re.sub(r"--[^\n]*", "", code)
@@ -53,6 +59,7 @@ def compile_lean(source: str, project_dir: str | Path, timeout: int = 180) -> Co
             encoding="utf-8",
             errors="replace",
             timeout=timeout,
+            env=clean_env(),
         )
     except subprocess.TimeoutExpired:
         return CompileResult(False, False, f"timeout after {timeout}s", timed_out=True)

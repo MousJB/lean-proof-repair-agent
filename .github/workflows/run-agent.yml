@@ -1,0 +1,42 @@
+name: Run agent
+
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "Key in models.json"
+        default: "deepseek"
+      mode:
+        description: "repair or resample"
+        default: "repair"
+
+permissions:
+  contents: write
+
+jobs:
+  agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - name: Run
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+        run: python -m repairagent.run --model "${{ inputs.model }}" --mode "${{ inputs.mode }}" --project . --workers 3
+      - name: Report and commit results
+        run: |
+          python -m repairagent.report
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add results
+          git commit -m "Results: ${{ inputs.model }} ${{ inputs.mode }}" || true
+          git pull --rebase
+          git push
